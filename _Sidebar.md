@@ -1,3 +1,3 @@
-[home](home)
-
+[HOME](home)
 ***
+* [Commands](Commands)
