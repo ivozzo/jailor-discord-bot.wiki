@@ -15,6 +15,8 @@ The command unmute will rollback the previous mute command, removing the mute ro
 ## Syntax
 `j! mute @user reason`
 
+`j! unmute @user`
+
 ### Example
 
 `j! mute @ivozzo#3046 Ok now you've done it!`
